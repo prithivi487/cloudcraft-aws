@@ -1,0 +1,15 @@
+# 📦 Deployment packages
+*.zip
+
+# 📦 Pillow (don't commit dependencies)
+PIL/
+Pillow*/
+
+# 🖼️ Test images (exclude screenshots folder)
+*.jpg
+*.jpeg
+*.png
+*.gif
+*.bmp
+!screenshots/
+!screenshots/**

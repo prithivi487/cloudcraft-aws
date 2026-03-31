@@ -1,0 +1,19 @@
+{
+  "Records": [
+    {
+      "eventVersion": "2.1",
+      "eventSource": "aws:s3",
+      "awsRegion": "us-east-1",
+      "eventName": "ObjectCreated:Put",
+      "s3": {
+        "bucket": {
+          "name": "my-image-input-bucket-<your-unique-id>"
+        },
+        "object": {
+          "key": "test-image.jpg",
+          "size": 1024
+        }
+      }
+    }
+  ]
+}
